@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I'm Jaismeet Kaur 👋
 
-<!--
-**jaismeetcoder45/jaismeetcoder45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech Information Technology Student** at Guru Nanak Dev Engineering College, Ludhiana
 
-Here are some ideas to get you started:
+💻 Passionate about Full Stack Web Development and building real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech Information Technology Student
+- 🌱 Currently learning **React, Node.js and Data Structures & Algorithms**
+- 💡 Interested in Full Stack Web Development
+- 🎯 Looking for Software Development Internship opportunities
+- 📍 Punjab, India
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- C++
+- JavaScript
+- PHP
+- SQL
+- HTML5
+- CSS3
+
+### Frontend
+- React
+- Bootstrap
+- Tailwind CSS
+
+### Backend
+- PHP
+- Node.js (Learning)
+
+### Database
+- MySQL
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- XAMPP
+- Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 Student Achievement Tracking System
+A PHP & MySQL based web application for managing student achievements with Student, Teacher and Admin modules.
+
+### 📚 Smart Study Planner
+A full-stack study planner to organize tasks, schedules and academic progress.
+
+### 🏫 Tuition Management System
+A web application for managing students, attendance and tuition-related activities.
+
+### ✅ React Todo App
+A simple task management application built using React.
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: 
+https://www.linkedin.com/in/jaismeet-kaur-304653319/
+- 🌐 Portfolio: *(Add your portfolio link here)*
+
+---
+
+⭐ Thanks for visiting my profile!
