@@ -68,7 +68,6 @@ A simple task management application built using React.
 
 - 💼 LinkedIn: 
 https://www.linkedin.com/in/jaismeet-kaur-304653319/
-- 🌐 Portfolio: *(Add your portfolio link here)*
 
 ---
 
